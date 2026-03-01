@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-gray-900 text-white;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
